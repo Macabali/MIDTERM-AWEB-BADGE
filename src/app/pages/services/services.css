@@ -1,0 +1,12 @@
+.search-bar {
+  margin-bottom: 20px;
+}
+
+.list-item {
+  margin-bottom: 15px;
+}
+
+.error {
+  color: #e74c3c;
+  font-weight: bold;
+}

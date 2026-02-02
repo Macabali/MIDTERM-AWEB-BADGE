@@ -1,0 +1,16 @@
+<div class="page">
+  <h1>Home</h1>
+
+  <p class="small-text">
+    This portal pulls remote records and shares them across pages.
+  </p>
+
+  <h3>Latest Updates</h3>
+
+  <div *ngFor="let post of latestPosts$ | async" class="list-item">
+    <strong>{{ post.title | uppercase }}</strong>
+    <p class="small-text">
+      {{ post.body | truncate:80 }}
+    </p>
+  </div>
+</div>

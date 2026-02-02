@@ -1,0 +1,9 @@
+form {
+  margin-top: 20px;
+}
+
+.submitted-message {
+  margin-top: 15px;
+  color: #27ae60;
+  font-weight: bold;
+}

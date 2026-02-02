@@ -1,0 +1,22 @@
+<div class="page">
+  <h1>🛠 Services</h1>
+
+  <input
+    type="text"
+    placeholder="Search by title or body..."
+    (input)="onSearch($event.target.value)"
+  />
+
+  <p class="small-text">Showing 100 records</p>
+
+  <div *ngFor="let post of posts$ | async" class="list-item">
+    <strong>{{ post.title }}</strong>
+    <p class="small-text">
+      {{ post.body | truncate:100 }}
+    </p>
+  </div>
+
+  <div class="error-box">
+    Failed to load service records.
+  </div>
+</div>
